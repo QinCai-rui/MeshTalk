@@ -1,7 +1,7 @@
 # MeshTalk
 
 <div align="center">
-  <sub><i>LETSSS GETTT MESHINGGG...</i></sub>
+  <sub><i>LET'SSS GETTTT MESHINGGGGG...</i></sub>
 </div>
 
 > [!WARNING]
